@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/fredybangs/salonaut?label=latest&include_prereleases"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6">
-  <img alt="Mac, macOS 14 or later, Apple Silicon" src="https://img.shields.io/badge/Mac-macOS%2014%2B%20Apple%20Silicon-555555">
+  <img alt="Mac, macOS 14 or later, Apple Silicon and Intel" src="https://img.shields.io/badge/Mac-macOS%2014%2B%20Apple%20Silicon%20%7C%20Intel-555555">
 </p>
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><strong>⬇ Download the latest version</strong></a>
@@ -106,9 +106,9 @@ The installer includes everything Salonaut needs: the .NET runtime and the FFmpe
 
 ## Salonaut for Mac
 
-The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and **Apple Silicon** (M1 or later). It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
+The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and works on **Apple Silicon** (M1 or later) and **Intel** Macs. The Intel part has not yet been tried on a real Intel Mac. It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
 
-1. Download `Salonaut-<version>-macos-arm64.dmg` from the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)**, open it and drag **Salonaut** onto **Applications**.
+1. Download `Salonaut-<version>-macos-universal.dmg` from the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)**, open it and drag **Salonaut** onto **Applications**.
 2. Open it. The app is signed by Byte Limited and checked by Apple; macOS asks once whether to open an app downloaded from the internet: choose **Open**.
 
 Your content is in `~/Library/Application Support/Salonaut`, and stream keys are in the Mac's Keychain. The rest of this page describes Windows; on a Mac use ⌘ in place of Ctrl. More: [Salonaut for Mac](https://salonaut.thespaceman.tech/docs/mac).
