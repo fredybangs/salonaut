@@ -4,11 +4,11 @@
 
 <h1 align="center">Salonaut</h1>
 <p align="center"><strong>Create. Present. Go Live.</strong></p>
-<p align="center">Church presentation and live-production software for Windows, with a Mac preview.</p>
+<p align="center">Church presentation and live-production software for Windows and Mac.</p>
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/fredybangs/salonaut?label=latest&include_prereleases"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6">
-  <img alt="Mac preview, macOS 14 or later, Apple Silicon" src="https://img.shields.io/badge/Mac%20preview-macOS%2014%2B%20Apple%20Silicon-555555">
+  <img alt="Mac, macOS 14 or later, Apple Silicon" src="https://img.shields.io/badge/Mac-macOS%2014%2B%20Apple%20Silicon-555555">
 </p>
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><strong>⬇ Download the latest version</strong></a>
@@ -25,7 +25,7 @@
 
 Salonaut puts everything a Sunday service needs into one window: **song lyrics, Scripture, videos and images, cameras, lower thirds and scrolling text, timers, an audience screen and a stage screen, local recording, and live streaming to Facebook, YouTube or any RTMP service**. You build the service in advance, then run it live from the operator's screen, or from a phone.
 
-It is free to download and use. It runs on Windows 10 and 11 (64-bit) and installs completely offline: no .NET, codecs or extra media software to set up. There is also a [preview for Macs](#salonaut-for-mac-preview).
+It is free to download and use. It runs on Windows 10 and 11 (64-bit) and installs completely offline: no .NET, codecs or extra media software to set up. There is also a [version for Macs](#salonaut-for-mac).
 
 > **Preview software.** Salonaut is in active development and has been used for real services, but every church's computer, cameras and network are different. **Rehearse on your own equipment before going live.** Updates arrive automatically (see [Updates](#updates)).
 
@@ -41,7 +41,7 @@ It is free to download and use. It runs on Windows 10 and 11 (64-bit) and instal
 - [What it does](#what-it-does)
 - [System requirements](#system-requirements)
 - [Install](#install)
-- [Salonaut for Mac (preview)](#salonaut-for-mac-preview)
+- [Salonaut for Mac](#salonaut-for-mac)
 - [Updates](#updates)
 - [Your first service](#your-first-service)
 - [Scripture](#scripture)
@@ -104,7 +104,7 @@ The installer includes everything Salonaut needs: the .NET runtime and the FFmpe
 
 **Uninstalling** (Windows Settings → Apps) removes the program but keeps your presentations, Bibles, media and settings.
 
-## Salonaut for Mac (preview)
+## Salonaut for Mac
 
 The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and **Apple Silicon** (M1 or later). It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
 
