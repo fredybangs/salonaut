@@ -109,8 +109,7 @@ The installer includes everything Salonaut needs: the .NET runtime and the FFmpe
 The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and **Apple Silicon** (M1 or later). It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
 
 1. Download `Salonaut-<version>-macos-arm64.dmg` from the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)**, open it and drag **Salonaut** onto **Applications**.
-2. Open it. The app is not yet signed with an Apple developer certificate, so macOS stops it the first time: choose **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Only do this for files you downloaded from this page.
+2. Open it. The app is signed by Byte Limited and checked by Apple; macOS asks once whether to open an app downloaded from the internet: choose **Open**.
 
 Your content is in `~/Library/Application Support/Salonaut`, and stream keys are in the Mac's Keychain. The rest of this page describes Windows; on a Mac use ⌘ in place of Ctrl. More: [Salonaut for Mac](https://salonaut.thespaceman.tech/docs/mac).
 
