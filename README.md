@@ -4,10 +4,11 @@
 
 <h1 align="center">Salonaut</h1>
 <p align="center"><strong>Create. Present. Go Live.</strong></p>
-<p align="center">Church presentation and live-production software for Windows.</p>
+<p align="center">Church presentation and live-production software for Windows, with a Mac preview.</p>
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/fredybangs/salonaut?label=latest&include_prereleases"></a>
   <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6">
+  <img alt="Mac preview, macOS 14 or later, Apple Silicon" src="https://img.shields.io/badge/Mac%20preview-macOS%2014%2B%20Apple%20Silicon-555555">
 </p>
 <p align="center">
   <a href="https://github.com/fredybangs/salonaut/releases/latest"><strong>⬇ Download the latest version</strong></a>
@@ -24,7 +25,7 @@
 
 Salonaut puts everything a Sunday service needs into one window: **song lyrics, Scripture, videos and images, cameras, lower thirds and scrolling text, timers, an audience screen and a stage screen, local recording, and live streaming to Facebook, YouTube or any RTMP service**. You build the service in advance, then run it live from the operator's screen, or from a phone.
 
-It is free to download and use. It runs on Windows 10 and 11 (64-bit) and installs completely offline: no .NET, codecs or extra media software to set up.
+It is free to download and use. It runs on Windows 10 and 11 (64-bit) and installs completely offline: no .NET, codecs or extra media software to set up. There is also a [preview for Macs](#salonaut-for-mac-preview).
 
 > **Preview software.** Salonaut is in active development and has been used for real services, but every church's computer, cameras and network are different. **Rehearse on your own equipment before going live.** Updates arrive automatically (see [Updates](#updates)).
 
@@ -40,6 +41,7 @@ It is free to download and use. It runs on Windows 10 and 11 (64-bit) and instal
 - [What it does](#what-it-does)
 - [System requirements](#system-requirements)
 - [Install](#install)
+- [Salonaut for Mac (preview)](#salonaut-for-mac-preview)
 - [Updates](#updates)
 - [Your first service](#your-first-service)
 - [Scripture](#scripture)
@@ -101,6 +103,16 @@ The installer includes everything Salonaut needs: the .NET runtime and the FFmpe
 - **Fonts:** Salonaut's interface prefers Inter and Montserrat and falls back to Segoe UI. Fonts used in your slides must be installed on the computer that presents them.
 
 **Uninstalling** (Windows Settings → Apps) removes the program but keeps your presentations, Bibles, media and settings.
+
+## Salonaut for Mac (preview)
+
+The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and **Apple Silicon** (M1 or later). It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
+
+1. Download `Salonaut-<version>-macos-arm64.dmg` from the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)**, open it and drag **Salonaut** onto **Applications**.
+2. Open it. The app is not yet signed with an Apple developer certificate, so macOS stops it the first time: choose **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**. Only do this for files you downloaded from this page.
+
+Your content is in `~/Library/Application Support/Salonaut`, and stream keys are in the Mac's Keychain. The rest of this page describes Windows; on a Mac use ⌘ in place of Ctrl. More: [Salonaut for Mac](https://salonaut.thespaceman.tech/docs/mac).
 
 ## Updates
 
@@ -253,6 +265,7 @@ Please **never post stream keys, passwords or your whole data folder**.
 Salonaut is free of charge. It bundles or uses:
 
 - **FFmpeg / FFprobe** for camera capture, recording and streaming. The included build contains GPL components (libx264). Licence and source information are installed with Salonaut under `MediaRuntime`.
+- The Mac app also uses **Avalonia**, **SkiaSharp**, **HarfBuzz**, **FluentIcons**, **QRCoder** and others. Every licence is inside the app, in `Contents/Resources/licenses`.
 - **NAudio** (MIT), **Microsoft.Data.Sqlite** and **SQLitePCLRaw**. Their licence texts are in the `Licenses` folder of the installation.
 - **NDI®** is a registered trademark of Vizrt NDI AB. The NDI runtime is installed separately, under its own licence.
 - **Bible translations, song lyrics, media and fonts** you add keep their own copyright. Make sure your church is licensed to display and stream them (for example through CCLI).
