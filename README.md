@@ -91,7 +91,7 @@ These are planning targets, not guarantees. Laptops in particular slow down unde
 
 ## Install
 
-1. Open the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)** and download `Salonaut-Setup-<version>-win-x64-offline.exe`.
+1. Open the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)** and download `Salonaut-Setup-<version>-win-x64-offline.exe`. When the latest release is for Mac only, its text links to the newest Windows installer.
 2. Run it under the Windows account that will operate the services. Tick **Create a desktop shortcut** on the last page if you want one.
 3. Open **Salonaut** from the Start menu or the desktop.
 
@@ -106,7 +106,7 @@ The installer includes everything Salonaut needs: the .NET runtime and the FFmpe
 
 ## Salonaut for Mac
 
-The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and works on **Apple Silicon** (M1 or later) and **Intel** Macs. The Intel part has not yet been tried on a real Intel Mac. It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
+The first Mac version has the same workspace as the Windows app and opens the same portable bundles. It needs **macOS 14 or later** and works on **Apple Silicon** (M1 or later) and **Intel** Macs. It also runs on a real Intel Mac, though not every feature has been tried there. It has not yet been proven with every projector, camera, mixer and streaming platform, so **rehearse a full service first**.
 
 1. Download `Salonaut-<version>-macos-universal.dmg` from the **[latest release](https://github.com/fredybangs/salonaut/releases/latest)**, open it and drag **Salonaut** onto **Applications**.
 2. Open it. The app is signed by Byte Limited and checked by Apple; macOS asks once whether to open an app downloaded from the internet: choose **Open**.
@@ -115,9 +115,10 @@ Your content is in `~/Library/Application Support/Salonaut`, and stream keys are
 
 ## Updates
 
-Salonaut checks this page for a new version once a day, and whenever you choose **Help → Check for updates**.
+Salonaut checks this page for a new version once a day (on a Mac, each time you open it), and whenever you choose **Help → Check for updates**.
 
-- You see what's new before anything is installed.
+- You see what's new before anything is installed. On a Mac you then choose **Update now**, **Remind later** or **Skip this update**.
+- Salonaut 1.1.0 and 1.2.0 for Mac do not show the update they find: choose **☰ → Help → Check for updates…**, then open **☰ → Help** again and choose **Install Salonaut …**.
 - **Updates are refused while you are streaming, recording, sending NDI or showing the audience screen**, so a service is never interrupted.
 - The download is checked against its published SHA-256 fingerprint, and a file that doesn't match is deleted, never run.
 - Salonaut saves your work, installs quietly and reopens. Your content is not touched.
